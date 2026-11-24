@@ -1,5 +1,5 @@
 #!name=免费码速报
-#!desc=每天 08:00 推送 App Store 免费兑换码。改自 XiaoMao 的 QX 脚本 free_codes.js，数据源为脚本内置的 Convex 公共接口，无需登录、无需 Cookie。
+#!desc=原作 XiaoMao（@xiaomaoJT，QX 版 free_codes.js）的非官方 Loon 适配版：每天 08:00 推送 App Store 免费兑换码，数据源为原作者内置的 Convex 公共接口，无需登录。仅供个人学习、非商业使用，版权归原作者所有。
 #!author=XiaoMao（原作）/ Muse（Loon 适配）
 #!homepage=https://github.com/xiaomaoJT/QxScript
 #!icon=https://avatars.githubusercontent.com/u/49260609
@@ -15,4 +15,4 @@ FreeCodeNotify = switch,true,tag=开启通知,desc=关掉就只写日志、不�
 FreeCodeHideLink = switch,false,tag=隐藏兑换链接,desc=开启后通知里只显示兑换码，不显示兑换链接
 
 [Script]
-cron "0 8 * * *" script-path=https://raw.githubusercontent.com/HMT-pro/Rules/main/adapted/free_codes_loon.js, tag=免费码速报, argument=[{FreeCodeLimit},{FreeCodeSource},{FreeCodeSort},{FreeCodePlatform},{FreeCodeMinRemain},{FreeCodeChunk},{FreeCodeNotify},{FreeCodeHideLink}]
+cron "0 8 * * *" script-path=https://gist.githubusercontent.com/HMT-pro/cb397bb66f5017c4140395f45853a0ab/raw/6e815cefc54da421ef5cc087458ee26040bc596e/free_codes_loon.js, tag=免费码速报, argument=[{FreeCodeLimit},{FreeCodeSource},{FreeCodeSort},{FreeCodePlatform},{FreeCodeMinRemain},{FreeCodeChunk},{FreeCodeNotify},{FreeCodeHideLink}]
