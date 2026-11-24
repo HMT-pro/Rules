@@ -1,0 +1,18 @@
+#!name=免费码速报
+#!desc=每天 08:00 推送 App Store 免费兑换码。改自 XiaoMao 的 QX 脚本 free_codes.js，数据源为脚本内置的 Convex 公共接口，无需登录、无需 Cookie。
+#!author=XiaoMao（原作）/ Muse（Loon 适配）
+#!homepage=https://github.com/xiaomaoJT/QxScript
+#!icon=https://avatars.githubusercontent.com/u/49260609
+
+[Argument]
+FreeCodeLimit = input,10,tag=推送条数上限,desc=每天最多推送多少条，填 0 表示不限
+FreeCodeSource = input,0,tag=数据来源,desc=0=全部App（默认） 1=仅精选 2=仅热门 3=仅趋势 4=三榜合并（去重）
+FreeCodeSort = input,2,tag=排序方式,desc=0=剩余多优先 1=最新上架 2=热门优先（默认） 3=评分优先
+FreeCodePlatform = input,0,tag=平台过滤,desc=0=全部（默认） 1=仅iOS 2=仅Android 3=仅多平台
+FreeCodeMinRemain = input,1,tag=最少剩余码数,desc=剩余码数低于这个值的过滤掉，默认 1
+FreeCodeChunk = input,10,tag=每条通知条数,desc=每条通知里放多少个 App，默认 10
+FreeCodeNotify = switch,true,tag=开启通知,desc=关掉就只写日志、不推送
+FreeCodeHideLink = switch,false,tag=隐藏兑换链接,desc=开启后通知里只显示兑换码，不显示兑换链接
+
+[Script]
+cron "0 8 * * *" script-path=https://raw.githubusercontent.com/HMT-pro/Rules/main/adapted/free_codes_loon.js, tag=免费码速报, argument=[{FreeCodeLimit},{FreeCodeSource},{FreeCodeSort},{FreeCodePlatform},{FreeCodeMinRemain},{FreeCodeChunk},{FreeCodeNotify},{FreeCodeHideLink}]
