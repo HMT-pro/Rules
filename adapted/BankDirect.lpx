@@ -1,5 +1,5 @@
 #!name = 银行金融直连
-#!desc = 支付宝、蚂蚁银行、汇丰、恒生、中银香港、众安银行、盈透证券等银行/券商域名走直连，避免走代理触发风控
+#!desc = 支付宝、蚂蚁银行、汇丰、恒生、中银香港、众安银行、盈透证券等境外银行券商，以及国内主要银行域名走直连，避免走代理触发风控
 #!author = miles
 #!tag = 直连
 
@@ -27,3 +27,37 @@ DOMAIN-SUFFIX,ibkr.com,DIRECT
 DOMAIN-SUFFIX,ibkr.com.cn,DIRECT
 DOMAIN-SUFFIX,elebank.com,DIRECT
 DOMAIN-SUFFIX,fosunhanig.com,DIRECT
+DOMAIN-SUFFIX,icbc.com.cn,DIRECT
+DOMAIN-SUFFIX,ccb.com,DIRECT
+DOMAIN-SUFFIX,abchina.com,DIRECT
+DOMAIN-SUFFIX,boc.cn,DIRECT
+DOMAIN-SUFFIX,bankcomm.com,DIRECT
+DOMAIN-SUFFIX,psbc.com,DIRECT
+DOMAIN-SUFFIX,cmbchina.com,DIRECT
+DOMAIN-SUFFIX,cib.com.cn,DIRECT
+DOMAIN-SUFFIX,spdb.com.cn,DIRECT
+DOMAIN-SUFFIX,citicbank.com,DIRECT
+DOMAIN-SUFFIX,cmbc.com.cn,DIRECT
+DOMAIN-SUFFIX,cebbank.com,DIRECT
+DOMAIN-SUFFIX,hxb.com.cn,DIRECT
+DOMAIN-SUFFIX,cgbchina.com.cn,DIRECT
+DOMAIN-SUFFIX,czbank.com,DIRECT
+DOMAIN-SUFFIX,cbhb.com.cn,DIRECT
+DOMAIN-SUFFIX,pingan.com,DIRECT
+DOMAIN-SUFFIX,hfbank.com.cn,DIRECT
+DOMAIN-SUFFIX,webank.com,DIRECT
+DOMAIN-SUFFIX,mybank.cn,DIRECT
+DOMAIN-SUFFIX,xwbank.com,DIRECT
+DOMAIN-SUFFIX,aibank.com,DIRECT
+DOMAIN-SUFFIX,bankofbeijing.com.cn,DIRECT
+DOMAIN-SUFFIX,bankofshanghai.com,DIRECT
+DOMAIN-SUFFIX,nbcb.com.cn,DIRECT
+DOMAIN-SUFFIX,njcb.com.cn,DIRECT
+DOMAIN-SUFFIX,jsbchina.cn,DIRECT
+DOMAIN-SUFFIX,hzbank.com.cn,DIRECT
+DOMAIN-SUFFIX,bocd.com.cn,DIRECT
+DOMAIN-SUFFIX,cqcbank.com,DIRECT
+DOMAIN-SUFFIX,bankoftianjin.com,DIRECT
+DOMAIN-SUFFIX,hrbb.com.cn,DIRECT
+DOMAIN-SUFFIX,shengjingbank.com.cn,DIRECT
+DOMAIN-SUFFIX,suzhoubank.com,DIRECT
