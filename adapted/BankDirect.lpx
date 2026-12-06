@@ -1,0 +1,29 @@
+#!name = 银行金融直连
+#!desc = 支付宝、蚂蚁银行、汇丰、恒生、中银香港、众安银行、盈透证券等银行/券商域名走直连，避免走代理触发风控
+#!author = Martin
+#!tag = 直连
+
+[Rule]
+DOMAIN-SUFFIX,alipay.com,DIRECT
+DOMAIN-SUFFIX,antbank.mo,DIRECT
+DOMAIN-SUFFIX,aliyuncs.com,DIRECT
+DOMAIN-KEYWORD,chiefgroup,DIRECT
+DOMAIN-SUFFIX,fotechwealth.com,DIRECT
+DOMAIN-SUFFIX,usmartsg.com,DIRECT
+DOMAIN-SUFFIX,zainvest.group,DIRECT
+DOMAIN-SUFFIX,za.group,DIRECT
+DOMAIN-SUFFIX,bochk.com,DIRECT
+DOMAIN-SUFFIX,boci.com.hk,DIRECT
+DOMAIN-SUFFIX,hsbc.com,DIRECT
+DOMAIN-SUFFIX,hsbc.com.hk,DIRECT
+DOMAIN-SUFFIX,hangseng.com,DIRECT
+DOMAIN-SUFFIX,hangseng.com.hk,DIRECT
+DOMAIN-SUFFIX,zabank.com,DIRECT
+DOMAIN-SUFFIX,zatech.com,DIRECT
+DOMAIN-SUFFIX,jetco.com.hk,DIRECT
+DOMAIN-SUFFIX,hkicl.com.hk,DIRECT
+DOMAIN-SUFFIX,iovation.com,DIRECT
+DOMAIN-SUFFIX,ibkr.com,DIRECT
+DOMAIN-SUFFIX,ibkr.com.cn,DIRECT
+DOMAIN-SUFFIX,elebank.com,DIRECT
+DOMAIN-SUFFIX,fosunhanig.com,DIRECT
